@@ -1,28 +1,28 @@
 # OCR-Label
 
-He thong cho phep nguoi dung tai anh nhan san pham len, su dung OCR de trich xuat thong tin dang van ban, luu ket qua de tim kiem san pham va tich hop AI Assistant de ho tro tra cuu, phan tich them cac thong tin chua co.
+Hệ thống cho phép người dùng tải ảnh nhãn sản phẩm lên, sử dụng OCR để trích xuất thông tin dưới dạng văn bản, lưu kết quả để tìm kiếm sản phẩm và tích hợp AI Assistant để hỗ trợ tra cứu, phân tích thêm các thông tin chưa có.
 
-## Cau truc du an
+## Cấu trúc dự án
 
-- `backend/`: FastAPI backend, xu ly OCR, trich xuat truong thong tin, tim kiem va chat AI.
+- `backend/`: FastAPI backend, xử lý OCR, trích xuất trường thông tin, tìm kiếm và chat AI.
 - `frontend/`: Next.js + React + TypeScript frontend.
-- `storage/`: Thu muc luu anh va ket qua xu ly khi chay local.
-- `datasets/`: Du lieu mau, metadata va ground truth.
-- `docs/`: Tai lieu kien truc du an.
+- `storage/`: Thư mục lưu ảnh và kết quả xử lý khi chạy local.
+- `datasets/`: Dữ liệu mẫu, metadata và ground truth.
+- `docs/`: Tài liệu kiến trúc dự án.
 
-## Khoi dong nhanh
+## Khởi động nhanh
 
 ```bash
 cp .env.example .env
 docker-compose up --build
 ```
 
-Sau khi server chay, truy cap:
+Sau khi server chạy, truy cập:
 
 - Frontend: `http://localhost:3000`
 - API docs: `http://localhost:8000/docs`
 
-## Ghi chu
+## Ghi chú
 
-- Khong commit `.env`, database local, `node_modules`, `.next`, anh upload va file ket qua sinh ra trong qua trinh chay.
-- Neu co Gemini API Key, he thong co the phan tich anh nhan san pham tot hon va trich xuat thong tin day du hon.
+- Không commit `.env`, database local, `node_modules`, `.next`, ảnh upload và file kết quả sinh ra trong quá trình chạy.
+- Nếu có Gemini API Key, hệ thống có thể phân tích ảnh nhãn sản phẩm tốt hơn và trích xuất thông tin đầy đủ hơn.
