@@ -1,0 +1,46 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: ocr_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage
+      - ./datasets:/app/datasets
+    env_file:
+      - .env.local
+    environment:
+      DATABASE_URL: postgresql://ocruser:ocrpassword@db:5432/ocr_labels
+      STORAGE_PATH: /app/storage
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: ocr_frontend
+    ports:
+      - "3000:3000"
+    env_file:
+      - frontend/.env.local
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  db:
+    image: postgres:15-alpine
+    container_name: ocr_db
+    environment:
+      POSTGRES_USER: ocruser
+      POSTGRES_PASSWORD: ocrpassword
+      POSTGRES_DB: ocr_labels
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+volumes:
+  pgdata:
