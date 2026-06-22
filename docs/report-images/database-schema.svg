@@ -1,0 +1,50 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" fill="#F8FAFC"/>
+  <text x="60" y="70" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Database Schema - OCR Label</text>
+  <text x="60" y="105" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">SQLite local / PostgreSQL khi chạy Docker Compose</text>
+
+  <rect x="70" y="150" width="500" height="500" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="70" y="150" width="500" height="62" rx="14" fill="#2563EB"/>
+  <path d="M70 198H570" stroke="#2563EB" stroke-width="28"/>
+  <text x="100" y="190" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">ocr_records</text>
+  <text x="100" y="238" fill="#0F172A" font-family="Consolas, monospace" font-size="17" font-weight="700">file_id</text>
+  <text x="460" y="238" fill="#0F172A" font-family="Consolas, monospace" font-size="17">PK</text>
+  <line x1="95" y1="252" x2="545" y2="252" stroke="#E2E8F0"/>
+  <text x="100" y="280" fill="#334155" font-family="Consolas, monospace" font-size="16">original_filename</text>
+  <text x="100" y="310" fill="#334155" font-family="Consolas, monospace" font-size="16">original_path</text>
+  <text x="100" y="340" fill="#334155" font-family="Consolas, monospace" font-size="16">preprocessed_path</text>
+  <text x="100" y="370" fill="#334155" font-family="Consolas, monospace" font-size="16">raw_text</text>
+  <text x="100" y="400" fill="#334155" font-family="Consolas, monospace" font-size="16">label_text</text>
+  <text x="100" y="430" fill="#334155" font-family="Consolas, monospace" font-size="16">bounding_boxes_json</text>
+  <text x="100" y="460" fill="#334155" font-family="Consolas, monospace" font-size="16">ocr_lines_json</text>
+  <text x="100" y="490" fill="#334155" font-family="Consolas, monospace" font-size="16">fields_json</text>
+  <text x="100" y="520" fill="#334155" font-family="Consolas, monospace" font-size="16">confidence_score</text>
+  <text x="100" y="550" fill="#334155" font-family="Consolas, monospace" font-size="16">status</text>
+  <text x="100" y="580" fill="#334155" font-family="Consolas, monospace" font-size="16">searchable_text</text>
+  <text x="100" y="610" fill="#334155" font-family="Consolas, monospace" font-size="16">embedding_json</text>
+  <text x="100" y="640" fill="#334155" font-family="Consolas, monospace" font-size="16">created_at</text>
+
+  <rect x="710" y="230" width="500" height="310" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="710" y="230" width="500" height="62" rx="14" fill="#7C3AED"/>
+  <path d="M710 278H1210" stroke="#7C3AED" stroke-width="28"/>
+  <text x="740" y="270" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">chat_messages</text>
+  <text x="740" y="318" fill="#0F172A" font-family="Consolas, monospace" font-size="17" font-weight="700">id</text>
+  <text x="1100" y="318" fill="#0F172A" font-family="Consolas, monospace" font-size="17">PK</text>
+  <line x1="735" y1="332" x2="1185" y2="332" stroke="#E2E8F0"/>
+  <text x="740" y="360" fill="#334155" font-family="Consolas, monospace" font-size="16">file_id</text>
+  <text x="740" y="390" fill="#334155" font-family="Consolas, monospace" font-size="16">question</text>
+  <text x="740" y="420" fill="#334155" font-family="Consolas, monospace" font-size="16">answer</text>
+  <text x="740" y="450" fill="#334155" font-family="Consolas, monospace" font-size="16">sources_json</text>
+  <text x="740" y="480" fill="#334155" font-family="Consolas, monospace" font-size="16">created_at</text>
+
+  <path d="M570 390 C630 390,650 390,710 390" stroke="#64748B" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="590" y="370" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="16">file_id optional context</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="70" y="690" width="1140" height="2" fill="#E2E8F0"/>
+  <text x="70" y="722" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="15">Ghi chú: fields_json lưu kết quả trích xuất; embedding_json chỉ có dữ liệu khi bật ENABLE_GEMINI_EMBEDDING=true.</text>
+</svg>

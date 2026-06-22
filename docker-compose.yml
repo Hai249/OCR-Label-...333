@@ -10,7 +10,7 @@ services:
       - ./storage:/app/storage
       - ./datasets:/app/datasets
     env_file:
-      - .env.local
+      - .env.example
     environment:
       DATABASE_URL: postgresql://ocruser:ocrpassword@db:5432/ocr_labels
       STORAGE_PATH: /app/storage
@@ -24,7 +24,7 @@ services:
     ports:
       - "3000:3000"
     env_file:
-      - frontend/.env.local
+      - frontend/.env.example
     depends_on:
       - backend
     restart: unless-stopped

@@ -1,0 +1,63 @@
+<svg width="1440" height="1180" viewBox="0 0 1440 1180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="1180" fill="#F6F8FA"/>
+  <rect x="0" y="0" width="1440" height="72" fill="#1B1B1B"/>
+  <text x="48" y="46" fill="#85EA2D" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Swagger UI</text>
+  <text x="1210" y="44" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16">OCR Label API</text>
+
+  <text x="80" y="130" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700">OCR Label API</text>
+  <text x="80" y="166" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Version 2.0.0 - OCR, auto-label, search, and chat API for product labels</text>
+  <text x="80" y="205" fill="#2563EB" font-family="Consolas, monospace" font-size="16">/openapi.json</text>
+
+  <rect x="80" y="250" width="1280" height="86" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="100" y="275" width="92" height="36" rx="4" fill="#61AFFE"/>
+  <text x="126" y="299" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GET</text>
+  <text x="220" y="300" fill="#111827" font-family="Consolas, monospace" font-size="20">/</text>
+  <text x="300" y="300" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Root service information</text>
+
+  <rect x="80" y="356" width="1280" height="86" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="100" y="381" width="92" height="36" rx="4" fill="#61AFFE"/>
+  <text x="126" y="405" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GET</text>
+  <text x="220" y="406" fill="#111827" font-family="Consolas, monospace" font-size="20">/health</text>
+  <text x="420" y="406" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Health check and Gemini configuration status</text>
+
+  <text x="80" y="505" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">OCR</text>
+  <rect x="80" y="532" width="1280" height="86" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <rect x="100" y="557" width="92" height="36" rx="4" fill="#49CC90"/>
+  <text x="119" y="581" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">POST</text>
+  <text x="220" y="582" fill="#111827" font-family="Consolas, monospace" font-size="20">/api/v1/ocr/upload</text>
+  <text x="540" y="582" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Upload image and run OCR/AI extraction</text>
+
+  <rect x="80" y="638" width="1280" height="86" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <rect x="100" y="663" width="92" height="36" rx="4" fill="#49CC90"/>
+  <text x="119" y="687" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">POST</text>
+  <text x="220" y="688" fill="#111827" font-family="Consolas, monospace" font-size="20">/api/v1/ocr/analyze/{file_id}</text>
+  <text x="640" y="688" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Re-analyze stored image with OCR/Gemini</text>
+
+  <rect x="80" y="744" width="1280" height="86" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <rect x="100" y="769" width="92" height="36" rx="4" fill="#61AFFE"/>
+  <text x="126" y="793" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GET</text>
+  <text x="220" y="794" fill="#111827" font-family="Consolas, monospace" font-size="20">/api/v1/ocr/results/{file_id}</text>
+  <text x="640" y="794" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Get saved OCR result</text>
+
+  <rect x="80" y="850" width="1280" height="86" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <rect x="100" y="875" width="92" height="36" rx="4" fill="#61AFFE"/>
+  <text x="126" y="899" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GET</text>
+  <text x="220" y="900" fill="#111827" font-family="Consolas, monospace" font-size="20">/api/v1/ocr/list</text>
+  <text x="500" y="900" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">List OCR records</text>
+
+  <text x="80" y="1000" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Search & Chat</text>
+  <rect x="80" y="1027" width="610" height="70" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <rect x="100" y="1044" width="92" height="36" rx="4" fill="#61AFFE"/>
+  <text x="126" y="1068" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">GET</text>
+  <text x="220" y="1069" fill="#111827" font-family="Consolas, monospace" font-size="19">/api/v1/search</text>
+
+  <rect x="730" y="1027" width="630" height="70" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <rect x="750" y="1044" width="92" height="36" rx="4" fill="#49CC90"/>
+  <text x="769" y="1068" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">POST</text>
+  <text x="870" y="1069" fill="#111827" font-family="Consolas, monospace" font-size="19">/api/v1/chat</text>
+
+  <rect x="80" y="1117" width="610" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <text x="100" y="1143" fill="#111827" font-family="Consolas, monospace" font-size="17">GET /api/v1/search/records, /api/v1/search/{file_id}</text>
+  <rect x="730" y="1117" width="630" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <text x="750" y="1143" fill="#111827" font-family="Consolas, monospace" font-size="17">GET /api/v1/chat/history</text>
+</svg>

@@ -1,0 +1,28 @@
+erDiagram
+    OCR_RECORDS {
+        string file_id PK
+        string original_filename
+        string original_path
+        string preprocessed_path
+        text raw_text
+        text label_text
+        json bounding_boxes_json
+        json ocr_lines_json
+        json fields_json
+        float confidence_score
+        string status
+        text searchable_text
+        json embedding_json
+        datetime created_at
+    }
+
+    CHAT_MESSAGES {
+        string id PK
+        string file_id FK
+        text question
+        text answer
+        json sources_json
+        datetime created_at
+    }
+
+    OCR_RECORDS ||--o{ CHAT_MESSAGES : "file_id"
